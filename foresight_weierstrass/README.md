@@ -2,7 +2,9 @@
 
 An [fpm](https://fpm.fortran-lang.org) (Fortran Package Manager) example that computes the [Weierstrass function](https://en.wikipedia.org/wiki/Weierstrass_function_(nowhere-differentiable_function)): \
 
-$$ W(x) = \sum_{n=0}^{\infty} a^n cos(b^n \cdot \pi \cdot x) $$     with a = 0.5, b = 3
+$$ W(x) = \sum_{n=0}^{\infty} a^n cos(b^n \cdot \pi \cdot x) $$
+
+with a = 0.5, b = 3
 
 over the range [-3 ; +3], renders it as an SVG with [foresight](https://github.com/szaghi/foresight), and displays the plot in a GTK4 window using [gtk-fortran](https://github.com/vmagnin/gtk-fortran/). Both are fpm dependencies.
 
