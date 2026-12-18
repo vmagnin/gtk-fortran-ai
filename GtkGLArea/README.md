@@ -56,7 +56,9 @@ fpm run --flag "-lepoxy -lGL"
 
 The `-lGL` option is required on the Ubuntu setup used for this example to resolve the OpenGL entry points. `-lepoxy` links against libepoxy; `libepoxy-dev` provides its development files.
 
-![GtkGLArea window](../screenshots/GtkGLArea.mp4)
+![GtkGLArea window](../screenshots/GtkGLArea.png)
+
+![Look the video](../screenshots/GtkGLArea.mp4)
 
 
 ## Animation parameters
