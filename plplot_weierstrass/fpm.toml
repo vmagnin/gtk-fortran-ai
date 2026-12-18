@@ -1,0 +1,12 @@
+name = "plplot_weierstrass"
+version = "0.1.0"
+license = "license"
+copyright = "Copyright 2026, vmagnin"
+keywords = ["gtk-fortran", "gtk4"]
+
+[build]
+link = ["plplot", "plplotfortran"]
+external-modules = ["plplot"]
+
+[dependencies]
+gtk-fortran = { git = "https://github.com/vmagnin/gtk-fortran", branch = "gtk4" }

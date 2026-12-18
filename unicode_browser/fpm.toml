@@ -1,0 +1,8 @@
+name = "unicode_browser"
+version = "0.1.0"
+license = "license"
+copyright = "Copyright 2026, vmagnin"
+keywords = ["gtk-fortran", "gtk4"]
+
+[dependencies]
+gtk-fortran = { git = "https://github.com/vmagnin/gtk-fortran", branch = "gtk4" }

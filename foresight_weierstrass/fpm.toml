@@ -1,0 +1,9 @@
+name = "foresight_weierstrass"
+version = "0.1.0"
+license = "MIT"
+description = "Weierstrass function plotted with foresight (SVG) and displayed in a GTK4 window"
+keywords = ["foresight", "gtk-fortran", "gtk4", "svg", "plotting"]
+
+[dependencies]
+foresight = { git = "https://github.com/szaghi/foresight" }
+gtk-fortran = { git = "https://github.com/vmagnin/gtk-fortran", branch = "gtk4" }

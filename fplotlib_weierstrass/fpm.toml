@@ -1,0 +1,8 @@
+name = "fplotlib_weierstrass"
+version = "0.1.0"
+license = "MIT"
+description = "Weierstrass function plotted with fplotlib and displayed in a GTK4 window"
+
+[dependencies]
+fplotlib = { git = "https://github.com/fortran-lang/fplotlib" }
+gtk-fortran = { git = "https://github.com/vmagnin/gtk-fortran.git", branch = "gtk4" }
