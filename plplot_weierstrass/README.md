@@ -24,40 +24,32 @@ The project will be built with the Fortran Package Manager [fpm](https://fpm.for
 
 The classical Weierstrass function is defined by the infinite series
 
-\[
+```math
 W(x) = \sum_{n=0}^{\infty} a^n \cos(\pi b^n x),
-\]
+```
 
-with the parameters
+with the parameters a = 0.5, b = 3.
 
-\[
-a = 0.5,\qquad b = 3.
-\]
-
-The example plots the function over
-
-\[
--3 \leq x \leq 3.
-\]
+The example plots the function over [-3; +3].
 
 An infinite series cannot be evaluated directly, so the program uses its
 eight-term partial sum:
 
-\[
+```math
 W_8(x) = \sum_{n=0}^{7} 0.5^n \cos(\pi\,3^n x).
-\]
+```
 
 Since the absolute value of each cosine is at most one, the omitted tail is
 bounded by
 
-\[
+```math
 \left|W(x)-W_8(x)\right|
 \leq \sum_{n=8}^{\infty} 0.5^n
 = 0.0078125.
-\]
+```
 
 The curve is sampled at 120,001 points. The displayed vertical range is
-fixed to \([-2.1, 2.1]\).
+fixed to [-2.1, +2.1].
 
 ## How it works
 
