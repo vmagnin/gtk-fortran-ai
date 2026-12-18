@@ -4,6 +4,8 @@ In this repository, you will find a collection of gtk-fortran examples essential
 
 They were tested under Linux. I have reviewed the code, but not every detail. They must be considered as proofs of concept related to the use of GTK widgets or fpm dependencies.
 
+Most examples runs in MSYS2/Windows11, except `GtkGLArea` and `foresight_weierstrass`, for the moment.
+
 
 ## The applications
 
